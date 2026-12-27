@@ -10,6 +10,11 @@ file holds exactly one line. Standard library only, no network.
 import os
 from pathlib import Path
 
+# ENTRY is split across lines only for readability; the fragments
+# concatenate (note trailing spaces) into one 199-character line.
+# The frozen-butter finish is deliberate: melting it in last, off a
+# rolling boil, emulsifies into the broth for silkiness without a
+# greasy surface.
 ENTRY = (
     "Simmer 400ml dashi+100ml soy milk+ginger 3min, whisk in "
     "miso/tahini/chili tare (1Tbsp/1/1tsp), add fresh noodles boiled "
